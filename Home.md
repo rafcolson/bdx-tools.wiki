@@ -1,0 +1,23 @@
+#BDX-Tools
+
+BDX-Tools is a collection of secondary tools for [BDX](https://github.com/GoranM/bdx), in particular, tools for the Dynamic Spacebar Menu, which can be accessed by pressing the space bar in the 3D view in [Blender](http://www.blender.org/). Searching for "tools" would be fastest.
+
+![dynamic spacebar menu](https://cloud.githubusercontent.com/assets/10002909/17989730/d2b059f0-6b2f-11e6-90e0-5b7edea915bb.png)
+
+### Java Package Synchronizer
+
+Because Java texts and other resources, such as images, can be stored internally in a Blend file, a single Blend file could be all you need to store a small BDX project.
+
+Over time a BDX game developer may have created and collected several of those small BDX projects or templates, which can be used in new projects later on. Importing a project would be as easy as putting the Blend file of that project in the new project's `blender` folder and renaming the `package` name of all the internal Java texts.
+
+This tool will detect if the package names of the internal Java texts are not in sync with the BDX project, and will sync those if wanted.
+
+![java package synchronizer](https://cloud.githubusercontent.com/assets/10002909/17989745/e6cc1168-6b2f-11e6-9ef8-8a90104c274d.png)
+
+### Android Project Manager
+
+After having created a BDX project for Android development a developer may have to utilize mobile sensors such as *Vibrator*, *Accelerometer*, *Gyroscope* or *Compass*, which are not accessible in the BDX project by default. BDX is built to leverage LibGDX. It's up to the game developer to manage LibGDX projects for Desktop, Android, Html or iOs. So, in order to use mobile sensors, the developer would have to modify relevant files within the project, which is explained in this tutorial on [Mobile Sensors](https://github.com/GoranM/bdx/wiki/Advanced-Tutorials%3A-Mobile-Sensors).
+
+This tool will check properties related to mobile sensors in a BDX Android project and will modify those if wanted.
+
+![android project manager](https://cloud.githubusercontent.com/assets/10002909/17989754/f1e6b724-6b2f-11e6-9d8a-2ea3c2a0a417.png)
