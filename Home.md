@@ -16,7 +16,7 @@ This tool will detect if the package names of the internal Java texts are not in
 
 ### Android Project Manager
 
-After having created a BDX project for Android development a developer may have to utilize mobile sensors such as *Vibrator*, *Accelerometer*, *Gyroscope* or *Compass*. Some are enabled by default, but some are not.
+After having created a BDX project for Android development a developer may have to utilize mobile sensors such as *Vibrator*, *Accelerometer*, *Gyroscope* or *Compass*. By default only *Accelerometer* and *Compass* are set to active.
 
 BDX is built to leverage LibGDX. It's up to the game developer to manage LibGDX projects for Desktop, Android, Html or iOs. So, in order to use some of the mobile sensors, or to configure other properties, such as *Screen Orientation* and *Resolution Strategy*, relevant files within the project would have to be modified, which is explained in [this tutorial on mobile sensors](https://github.com/GoranM/bdx/wiki/Advanced-Tutorials%3A-Mobile-Sensors).
 
