@@ -1,6 +1,6 @@
 #BDX-Tools
 
-BDX-Tools is a collection of secondary tools for [BDX](https://github.com/GoranM/bdx), in particular, tools for the Dynamic Spacebar Menu, which can be accessed by pressing the space bar in the 3D view in [Blender](http://www.blender.org/). Searching for "tools" would be fastest.
+BDX-Tools is a collection of secondary tools for [BDX](https://github.com/GoranM/bdx), in particular, tools for the Dynamic Spacebar Menu, which can be accessed by pressing the space bar in the 3D view in [Blender](http://www.blender.org/). Searching for "tools" should be fastest.
 
 ![dynamic spacebar menu](https://cloud.githubusercontent.com/assets/10002909/17989730/d2b059f0-6b2f-11e6-90e0-5b7edea915bb.png)
 
