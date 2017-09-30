@@ -30,4 +30,4 @@ A BDX project may contain large objects, such as landscapes or cities. Such stat
 
 This tool will multi-sect a plane into a grid of sections of a particular size. The normals will be customized automatically. Optionally a map of sections of materials of vertices is exported as a json file, to be able to manually create meshes in BDX.
 
-![plane sectionalizer](https://user-images.githubusercontent.com/10002909/31049786-fc6332ee-a63a-11e7-8259-50352244b44c.png)
+![plane sectionalizer](https://user-images.githubusercontent.com/10002909/31050233-e2671298-a644-11e7-945d-e4ffbd3fa2ce.png)
