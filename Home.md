@@ -2,7 +2,7 @@
 
 BDX-Tools is a collection of secondary tools for [BDX](https://github.com/GoranM/bdx), in particular, tools for the Dynamic Spacebar Menu, which can be accessed by pressing the space bar in the 3D view in [Blender](http://www.blender.org/). Searching for "tools" should be fastest.
 
-![dynamic spacebar menu](https://cloud.githubusercontent.com/assets/10002909/17989730/d2b059f0-6b2f-11e6-90e0-5b7edea915bb.png)
+![dynamic spacebar menu](https://user-images.githubusercontent.com/10002909/31049555-c49781e4-a635-11e7-8dad-5eab8fd94616.png)
 
 ### Java Package Synchronizer
 
@@ -23,3 +23,11 @@ BDX is built to leverage LibGDX. It's up to the game developer to manage LibGDX 
 This tool will check properties related to mobile sensors in a BDX Android project and will modify those if wanted.
 
 ![android project manager](https://cloud.githubusercontent.com/assets/10002909/18071496/977f46e6-6e56-11e6-8018-84a23503c268.png)
+
+### Plane Sectionalizer
+
+A BDX project may contain large objects, such as landscapes or cities. Such static objects may be too large for BDX to be able to export (exceeding the maximum of *4095 vertices* or *1365 triangles*). Or a BDX developer may need dynamic loading of sections.
+
+This tool will multi-sect a plane into a grid of sections of a particular size. The normals will be customized automatically. Optionally a map of sections of materials of vertices is exported as a json file, to be able to manually create meshes in BDX.
+
+![plane sectionalizer](https://user-images.githubusercontent.com/10002909/31049786-fc6332ee-a63a-11e7-8259-50352244b44c.png)
