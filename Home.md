@@ -28,6 +28,6 @@ This tool will check properties related to mobile sensors in a BDX Android proje
 
 A BDX project may contain large objects such as landscapes and cities. Such static objects may be too large for BDX to be able to export (exceeding the maximum of *4095 vertices* or *1365 triangles*). Or a game developer may use dynamic loading of sections.
 
-This tool will multi-sect a plane into sections of a particular size. The normals will be customized automatically. Optionally a map of sections of materials of vertices is exported as a json file, to be able to manually create meshes in BDX.
+This tool will multi-sect a plane into sections of a particular size. The normals will be customized automatically. Optionally a map of sections of materials of vertices is exported as a json file, to be able to manually create meshes in BDX. If more than one object is selected sections of the joined object will be created and will be named after the active object.
 
 ![plane sectionalizer](https://user-images.githubusercontent.com/10002909/31050233-e2671298-a644-11e7-945d-e4ffbd3fa2ce.png)
